@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Sans", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-headline: "Montserrat", sans-serif;
+
+  /* Azure Stone Design Colors */
+  --color-background: #051424;
+  --color-surface-container: #122131;
+  --color-surface-container-high: #1c2b3c;
+  --color-surface-container-highest: #273647;
+  --color-surface-container-low: #0d1c2d;
+  --color-surface-container-lowest: #010f1f;
+  
+  --color-on-surface: #d4e4fa;
+  --color-on-surface-variant: #c6c6cd;
+  
+  --color-primary: #bec6e0;
+  --color-secondary: #ffca45;
+  --color-tertiary: #2fd9f4;
+  --color-on-tertiary: #00363e;
+}
+
+/* Light theme color override configurations */
+.light {
+  --color-background: #faf8ff;
+  --color-surface-container: #ebedff;
+  --color-surface-container-high: #e2e4ff;
+  --color-surface-container-highest: #d9dbff;
+  --color-surface-container-low: #f2f3ff;
+  --color-surface-container-lowest: #ffffff;
+
+  --color-on-surface: #1a1c1e;
+  --color-on-surface-variant: #44474e;
+
+  --color-primary: #005fb0;
+  --color-secondary: #d4a017;
+  --color-tertiary: #006874;
+  --color-on-tertiary: #ffffff;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+[dir="rtl"] {
+  font-family: var(--font-sans);
+}
+
+.font-headline-md {
+  font-family: var(--font-headline);
+}
